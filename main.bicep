@@ -177,7 +177,7 @@ resource asaToRedisFuncSite 'Microsoft.Web/sites@2021-03-01' = {
     siteConfig: {
       minTlsVersion: '1.2'
       ftpsState: 'Disabled'
-      netFrameworkVersion: 'v6.0'
+      netFrameworkVersion: 'v10.0'
       functionAppScaleLimit: 10
       appSettings: [
         {
@@ -204,7 +204,7 @@ resource asaToRedisFuncSite 'Microsoft.Web/sites@2021-03-01' = {
         }
         {
           name: 'FUNCTIONS_WORKER_RUNTIME'
-          value: 'dotnet'
+          value: 'dotnet-isolated'
         }
         {
           name: 'RedisConnectionString'
